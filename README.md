@@ -13,11 +13,12 @@ A lightweight, real-time speech recognition system optimized for Raspberry Pi 4.
 - **🎯 Low Latency** - Processing delay < 500ms
 
 ## 🎥 Demo
-
+![system panel](./panel.png)
 ```
 🎙️ User speaks: "Hello, how are you today?"
 📝 Live output:   "Hello, how are" → "Hello, how are you" → "Hello, how are you today?"
 ```
+
 
 ## 📋 Requirements
 
